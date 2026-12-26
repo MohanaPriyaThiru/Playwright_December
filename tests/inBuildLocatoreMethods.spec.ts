@@ -47,6 +47,7 @@ test("Userfacing Locators", async ({ page }) => {
   await page.goto("https://www.google.com/");
   await page.getByLabel("Search", { exact: true }).fill("Playwright");
   await page.waitForTimeout(3000);
+  await page.waitForTimeout(2000);
 });
 
 test("GetByTitle @smoke", async ({ page }) => {
