@@ -49,7 +49,7 @@ test("Userfacing Locators", async ({ page }) => {
   await page.waitForTimeout(3000);
 });
 
-test("GetByTitle", async ({ page }) => {
+test("GetByTitle @smoke", async ({ page }) => {
   await page.goto(
     "https://testautomationpractice.blogspot.com/p/playwrightpractice.html",
   );
